@@ -1,0 +1,27 @@
+{
+  "name": "door-lead",
+  "version": "1.0.0",
+  "description": "Two-room door relay with beat-first walking and post-settle camera framing",
+  "main": "index.js",
+  "bin": {
+    "door-lead": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node index.js --check",
+    "play": "node index.js",
+    "test:python": "python3 -m unittest discover -s tests -v"
+  },
+  "keywords": [
+    "door",
+    "camera",
+    "movement",
+    "stage",
+    "node-test"
+  ],
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}
